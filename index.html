@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rethies | AI Engineer & UI/UX Developer</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dashboard-theme">
+    <div class="glow-mesh"></div>
+    <div class="noise-overlay"></div>
+    <div class="cursor-glow"></div>
+
+    <!-- Background Aurora Effects -->
+    <div class="aurora-container">
+        <div class="aurora-blob aurora-1"></div>
+        <div class="aurora-blob aurora-2"></div>
+        <div class="aurora-blob aurora-3"></div>
+    </div>
+
+    <!-- Sticky Topic Bar -->
+    <div class="sticky-topic-bar">
+        <span class="topic-label">Navigation</span>
+    </div>
+
+    <main class="dashboard-grid">
+        <!-- Sidebar Navigation -->
+        <nav class="sidebar bento-card">
+            <div class="logo">Rethies<span></span></div>
+            <ul class="nav-links">
+                <li><a href="#hero" class="active" title="Home"><i class="fas fa-home"></i></a></li>
+                <li><a href="#projects" title="Projects"><i class="fas fa-project-diagram"></i></a></li>
+                <li><a href="#journey" title="Journey"><i class="fas fa-graduation-cap"></i></a></li>
+                <li><a href="#contact" title="Contact"><i class="fas fa-paper-plane"></i></a></li>
+            </ul>
+            <div class="nav-footer">
+                <div class="status-dot"></div>
+            </div>
+        </nav>
+
+        <!-- Hero Card (Detailed) -->
+        <section id="hero" class="bento-card hero-widget" data-topic="Profile">
+            <div class="widget-header-minimal">
+                <span class="widget-tag">Profile</span>
+                <div class="availability">
+                    <span class="pulse"></span> Active for Projects
+                </div>
+            </div>
+            <div class="hero-main-content">
+                <div class="profile-ring">
+                    <img src="assets/profile_photo.png" alt="Rethies">
+                </div>
+                <div class="hero-text">
+                    <h1>Rethies <span class="accent-text">Ragavandhira</span></h1>
+                    <p class="hero-sub">AI & Data Science Student • UI/UX Design Specialist • AI Researcher</p>
+                    <p class="hero-desc">Building the future of human-machine interaction through intelligent design and
+                        robust engineering.</p>
+                    <div class="hero-cta">
+                        <a href="Rethies Ragavandhira M Resume.pdf" target="_blank" class="btn-glow-outline"><i
+                                class="fas fa-file-download"></i> View Resume</a>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-footer-stats">
+                <div class="h-stat"><span>3+</span> Core Projects</div>
+                <div class="h-stat"><span>7.0</span> Current CGPA</div>
+                <div class="h-stat"><span>2+</span> Research Focus</div>
+            </div>
+        </section>
+
+
+        <!-- Detailed Tech Mastery Widget -->
+        <section class="bento-card tech-detailed-widget" data-topic="Expertise">
+            <h3>The Stack</h3>
+            <div class="tech-sections">
+                <div class="tech-cat">
+                    <span class="cat-label">Core Languages</span>
+                    <div class="tech-list">
+                        <span>Python</span><span>JavaScript</span><span>Java</span><span>C</span>
+                    </div>
+                </div>
+                <div class="tech-cat">
+                    <span class="cat-label">Frameworks</span>
+                    <div class="tech-list">
+                        <span>React</span><span>Flask</span><span>Tailwind</span><span>Expo</span>
+                    </div>
+                </div>
+                <div class="tech-cat">
+                    <span class="cat-label">Design & Tools</span>
+                    <div class="tech-list">
+                        <span>Figma</span><span>Postman</span><span>Git</span><span>Colab</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Widget (Deep Detail) -->
+        <section id="projects" class="bento-card projects-widget" data-topic="Selected Works">
+            <div class="widget-header">
+                <h3>Selected Works</h3>
+                <div class="header-actions">
+                    <span class="count-badge">4 Projects</span>
+                </div>
+            </div>
+            <div class="project-grid-detailed">
+                <!-- Petta Holidays -->
+                <div class="project-card-visual"
+                    onclick="window.open('https://github.com/RethiesRagavandhira/Travel-Booking-web-page-Petta-Holidays.git', '_blank')">
+                    <div class="p-card-image">
+                        <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&q=80&w=800"
+                            alt="Petta Holidays">
+                        <div class="p-card-overlay">
+                            <span class="p-tag">Frontend</span>
+                        </div>
+                    </div>
+                    <div class="p-card-footer">
+                        <div class="p-card-info">
+                            <h4>Petta Holidays</h4>
+                            <p>Travel Booking Architecture</p>
+                        </div>
+                        <div class="p-card-link"><i class="fas fa-external-link-alt"></i></div>
+                    </div>
+                </div>
+
+                <!-- MindNest -->
+                <div class="project-card-visual">
+                    <div class="p-card-image">
+                        <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&q=80&w=800"
+                            alt="MindNest">
+                        <div class="p-card-overlay">
+                            <span class="p-tag">AI & Flask</span>
+                        </div>
+                    </div>
+                    <div class="p-card-footer">
+                        <div class="p-card-info">
+                            <h4>MindNest</h4>
+                            <p>AI Creator Ecosystem</p>
+                        </div>
+                        <div class="p-card-link"><i class="fas fa-chevron-right"></i></div>
+                    </div>
+                </div>
+
+                <!-- Vehicle Finder -->
+                <div class="project-card-visual">
+                    <div class="p-card-image">
+                        <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=800"
+                            alt="Vehicle Finder">
+                        <div class="p-card-overlay">
+                            <span class="p-tag">UI/UX Design</span>
+                        </div>
+                    </div>
+                    <div class="p-card-footer">
+                        <div class="p-card-info">
+                            <h4>Vehicle Finder</h4>
+                            <p>Premium Automotive E-Commerce</p>
+                        </div>
+                        <div class="p-card-link"><i class="fas fa-chevron-right"></i></div>
+                    </div>
+                </div>
+
+                <!-- Cricket Scoring -->
+                <div class="project-card-visual">
+                    <div class="p-card-image">
+                        <img src="https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&q=80&w=800"
+                            alt="Cricket Scoring">
+                        <div class="p-card-overlay">
+                            <span class="p-tag">ML Analytics</span>
+                        </div>
+                    </div>
+                    <div class="p-card-footer">
+                        <div class="p-card-info">
+                            <h4>Cricket Scoring</h4>
+                            <p>AI-Based Performance Analysis</p>
+                        </div>
+                        <div class="p-card-link"><i class="fas fa-chevron-right"></i></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Detailed Journey Widget -->
+        <section id="journey" class="bento-card journey-detailed-widget" data-topic="Chronicles">
+            <h3>Professional Roots</h3>
+            <div class="journey-v-track">
+                <div class="j-block">
+                    <div class="j-time">2023 – 2027</div>
+                    <div class="j-info">
+                        <h4>B.Tech AI & Data Science</h4>
+                        <p class="j-inst">K.S. Rangasamy College of Technology</p>
+                        <ul class="j-details">
+                            <li>Focus: Computer Vision, NLP, Stats</li>
+                            <li>Current CGPA: 7.0</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="j-block highlight">
+                    <div class="j-time">Oct – Dec 2025</div>
+                    <div class="j-info">
+                        <h4>AI Researcher Intern</h4>
+                        <p class="j-inst">IGrad Labs</p>
+                        <ul class="j-details">
+                            <li>Built CV Models for Sports Analytics</li>
+                            <li>Real-time Highlight Extraction</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Global Communication Center (Expanded Contact) -->
+        <section id="contact" class="bento-card contact-detailed-widget" data-topic="Connect">
+            <div class="contact-inner-grid">
+                <!-- Contact Form Side -->
+                <div class="contact-form-side">
+                    <h3>Send a Pulse</h3>
+                    <p class="side-desc">Have a question or a proposal? I'm usually online.</p>
+                    <form id="contact-form" class="dashboard-form">
+                        <div class="input-group">
+                            <input type="text" id="name" placeholder="Full Name" required>
+                            <input type="email" id="email" placeholder="Email Address" required>
+                        </div>
+                        <textarea id="message" rows="4" placeholder="Your Message..." required></textarea>
+                        <button type="submit" class="btn-glow-full">Dispatch Message <i
+                                class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+
+                <!-- Live Connections Side -->
+                <div class="contact-links-side">
+                    <div class="link-grid">
+                        <a href="mailto:tgmrethies@gmail.com" class="social-box-modern">
+                            <i class="fas fa-envelope"></i>
+                            <div class="social-text">
+                                <span class="s-label">Email</span>
+                                <span class="s-val">tgmrethies@gmail.com</span>
+                            </div>
+                        </a>
+                        <a href="https://www.linkedin.com/in/rethies-ragavandhira-b80446292/" target="_blank"
+                            class="social-box-modern">
+                            <i class="fab fa-linkedin"></i>
+                            <div class="social-text">
+                                <span class="s-label">LinkedIn</span>
+                                <span class="s-val">Rethies Ragavandhira</span>
+                            </div>
+                        </a>
+                        <a href="https://github.com/RethiesRagavandhira" target="_blank" class="social-box-modern">
+                            <i class="fab fa-github"></i>
+                            <div class="social-text">
+                                <span class="s-label">GitHub</span>
+                                <span class="s-val">RethiesRagavandhira</span>
+                            </div>
+                        </a>
+                        <a href="tel:+918428703546" class="social-box-modern">
+                            <i class="fas fa-phone-alt"></i>
+                            <div class="social-text">
+                                <span class="s-label">Direct Line</span>
+                                <span class="s-val">+91 8428703546</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
